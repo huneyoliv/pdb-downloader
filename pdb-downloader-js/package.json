@@ -1,0 +1,26 @@
+{
+  "name": "pdb-downloader",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js", "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/node": "^25.0.10",
+    "axios": "^1.13.4",
+    "cheerio": "^1.2.0",
+    "form-data": "^4.0.5",
+    "fs-extra": "^11.3.3",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/fs-extra": "^11.0.4",
+    "ts-node": "^10.9.2"
+  }
+}
